@@ -30,3 +30,6 @@
 * 9.3.8 Business model - describes methods by which the business mission is expected to be achieved, focusing on methods supported by the system to be developed or changed
 * 9.3.9 Information environment - describes the overall strategy for organization-level decisions for multiple information systems
 * 9.3.10 Business processes - provides descriptions of the processes that the system will support and how they align with the business goals and objectives
+
+#  My Business Analysis
+* In order to prepare for writing a BRS, I identified and collected notable information from different sources. When collecting the information, I kept track of where that information came from. Before collecting information I validated the credibility of the source. My sources included different websites and books. 
