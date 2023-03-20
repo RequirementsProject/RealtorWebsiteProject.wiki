@@ -22,3 +22,6 @@ The best way I can go about identifying stakeholders is by looking at who the us
 * Stakeholders - Provide different viewpoints on the product. Very important for engineers to view each viewpoint when eliciting requirements.
 * Operation Environment - Determine in which type of environment product will be use in. Requirements will differ in different environments. 
 * Organization Environment - Determine the business process the Software is going to support. Important to keep in mind to prevent unplanned change on business process. 
+
+### User Characteristics link
+[User Characteristics](https://github.com/RequirementsProject/RealtorWebsiteProject/wiki/User-Characteristics)
